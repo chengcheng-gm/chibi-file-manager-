@@ -13,7 +13,7 @@
 
 # ENGLISH IMPORTANT NOTE
 # COMMERCIAL USE PROHIBITED
-# Before, please access the following link: https://www.mediafire.com/file/1ueef9p2whkvpxt/AnimeFileManager.rar/file or this alternative one:  to download the project files, because exceeds the github file size limit. Project folder estimated size is 1.000 MB (1GB). # 
+# Before, please access the following link for the project files download: https://www.mediafire.com/file/1ueef9p2whkvpxt/AnimeFileManager.rar/file or this alternative one: , because exceeds the github file size limit. Project folder estimated size is 1.000 MB (1GB). # 
 
 # 🌸 Chibi Repo Studio
 

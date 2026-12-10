@@ -6,7 +6,14 @@
 
 ![Visão no navegador](navegador.png)
 
-# IMPORTANTE: Antes de ler o projeto, por favor baixe ele através deste link, pois não cabe aqui no Github. Tamanho aproximado de 986 MB
+# NOTA EM PT-BR
+# PROIBIDO O USO COMERCIAL 
+# Antes de ler o projeto, por favor baixe ele através deste link: ou neste outro link: , pois não cabe aqui no Github. Tamanho aproximado de 1.000 MB (1GB). # 
+
+
+# ENGLISH IMPORTANT NOTE
+# COMMERCIAL USE PROHIBITED
+# Before, please access the following link: or this alternative one:  to download the project files, because exceeds the github file size limit. Project folder estimated size is 1.000 MB (1GB). # 
 
 # 🌸 Chibi Repo Studio
 
